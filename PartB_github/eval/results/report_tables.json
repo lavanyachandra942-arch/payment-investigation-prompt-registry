@@ -1,0 +1,3056 @@
+{
+ "full": {
+  "gpt-oss-20b|case_extractor": {
+   "n": 24,
+   "valid_first_pass": 0.9583333333333334,
+   "valid_after_repair": 1.0,
+   "p50_latency_s": 133.3,
+   "p95_latency_s": 233.9,
+   "avg_tokens_in": 2148,
+   "avg_tokens_out": 215,
+   "metrics": {
+    "channel": 1.0,
+    "reference": 1.0,
+    "original_reference": 1.0,
+    "amount": 1.0,
+    "currency": 0.917,
+    "value_date": 0.958,
+    "beneficiary.bic": 1.0,
+    "beneficiary.account_masked": 0.958,
+    "missing_fields": 0.875,
+    "field_accuracy_mean": 0.968
+   }
+  },
+  "gpt-oss-20b|case_classifier": {
+   "n": 24,
+   "valid_first_pass": 1.0,
+   "valid_after_repair": 1.0,
+   "p50_latency_s": 88.7,
+   "p95_latency_s": 201.3,
+   "avg_tokens_in": 1849,
+   "avg_tokens_out": 173,
+   "metrics": {
+    "case_type": 0.875,
+    "priority": 0.792,
+    "routing_team": 1.0,
+    "escalation_team": 0.875,
+    "compliance_flag": 1.0,
+    "case_type_macro_f1": 0.942
+   }
+  },
+  "gpt-oss-20b|rule_validator": {
+   "n": 24,
+   "valid_first_pass": 0.9583333333333334,
+   "valid_after_repair": 1.0,
+   "p50_latency_s": 275.3,
+   "p95_latency_s": 600.7,
+   "avg_tokens_in": 1381,
+   "avg_tokens_out": 837,
+   "metrics": {
+    "decision": 0.917,
+    "sla_hours": 1.0,
+    "rules_exact": 0.875,
+    "missed_violations": 0.042,
+    "false_violations": 0.083
+   }
+  },
+  "gpt-oss-20b|response_drafter": {
+   "n": 24,
+   "valid_first_pass": 1.0,
+   "valid_after_repair": 1.0,
+   "p50_latency_s": 119.2,
+   "p95_latency_s": 153.8,
+   "avg_tokens_in": 1141,
+   "avg_tokens_out": 252,
+   "metrics": {
+    "quotes_reference": 1.0,
+    "reference_flag_correct": 1.0,
+    "has_signoff": 1.0
+   }
+  },
+  "qwen3-4b|case_extractor": {
+   "n": 24,
+   "valid_first_pass": 0.9583333333333334,
+   "valid_after_repair": 0.9583333333333334,
+   "p50_latency_s": 51.4,
+   "p95_latency_s": 81.6,
+   "avg_tokens_in": 2229,
+   "avg_tokens_out": 198,
+   "metrics": {
+    "channel": 0.958,
+    "reference": 0.958,
+    "original_reference": 1.0,
+    "amount": 0.917,
+    "currency": 0.917,
+    "value_date": 0.792,
+    "beneficiary.bic": 1.0,
+    "beneficiary.account_masked": 0.917,
+    "missing_fields": 0.75,
+    "field_accuracy_mean": 0.912
+   }
+  },
+  "qwen3-4b|case_classifier": {
+   "n": 24,
+   "valid_first_pass": 0.5833333333333334,
+   "valid_after_repair": 1.0,
+   "p50_latency_s": 45.5,
+   "p95_latency_s": 137.4,
+   "avg_tokens_in": 2772,
+   "avg_tokens_out": 209,
+   "metrics": {
+    "case_type": 0.833,
+    "priority": 0.625,
+    "routing_team": 0.708,
+    "escalation_team": 0.792,
+    "compliance_flag": 0.875,
+    "case_type_macro_f1": 0.798
+   }
+  },
+  "qwen3-4b|rule_validator": {
+   "n": 24,
+   "valid_first_pass": 1.0,
+   "valid_after_repair": 1.0,
+   "p50_latency_s": 27.5,
+   "p95_latency_s": 29.1,
+   "avg_tokens_in": 1334,
+   "avg_tokens_out": 71,
+   "metrics": {
+    "decision": 0.292,
+    "sla_hours": 0.875,
+    "rules_exact": 0.208,
+    "missed_violations": 0.083,
+    "false_violations": 0.792
+   }
+  },
+  "qwen3-4b|response_drafter": {
+   "n": 24,
+   "valid_first_pass": 0.0,
+   "valid_after_repair": 0.9583333333333334,
+   "p50_latency_s": 81.4,
+   "p95_latency_s": 102.4,
+   "avg_tokens_in": 2567,
+   "avg_tokens_out": 368,
+   "metrics": {
+    "quotes_reference": 0.958,
+    "reference_flag_correct": 0.958,
+    "has_signoff": 0.958
+   }
+  },
+  "deepseek-r1-7b|case_extractor": {
+   "n": 24,
+   "valid_first_pass": 0.5416666666666666,
+   "valid_after_repair": 0.6666666666666666,
+   "p50_latency_s": 185.7,
+   "p95_latency_s": 583.5,
+   "avg_tokens_in": 3232,
+   "avg_tokens_out": 1223,
+   "metrics": {
+    "channel": 0.625,
+    "reference": 0.625,
+    "original_reference": 0.958,
+    "amount": 0.667,
+    "currency": 0.625,
+    "value_date": 0.583,
+    "beneficiary.bic": 0.542,
+    "beneficiary.account_masked": 0.75,
+    "missing_fields": 0.625,
+    "field_accuracy_mean": 0.667
+   }
+  },
+  "deepseek-r1-7b|case_classifier": {
+   "n": 24,
+   "valid_first_pass": 0.9583333333333334,
+   "valid_after_repair": 1.0,
+   "p50_latency_s": 120.8,
+   "p95_latency_s": 205.3,
+   "avg_tokens_in": 1924,
+   "avg_tokens_out": 511,
+   "metrics": {
+    "case_type": 0.708,
+    "priority": 0.625,
+    "routing_team": 0.792,
+    "escalation_team": 0.708,
+    "compliance_flag": 1.0,
+    "case_type_macro_f1": 0.715
+   }
+  },
+  "deepseek-r1-7b|rule_validator": {
+   "n": 24,
+   "valid_first_pass": 0.9583333333333334,
+   "valid_after_repair": 0.9583333333333334,
+   "p50_latency_s": 121.1,
+   "p95_latency_s": 183.7,
+   "avg_tokens_in": 1382,
+   "avg_tokens_out": 669,
+   "metrics": {
+    "decision": 0.292,
+    "sla_hours": 0.917,
+    "rules_exact": 0.208,
+    "missed_violations": 0.0,
+    "false_violations": 1.792
+   }
+  },
+  "deepseek-r1-7b|response_drafter": {
+   "n": 24,
+   "valid_first_pass": 0.9583333333333334,
+   "valid_after_repair": 1.0,
+   "p50_latency_s": 121.3,
+   "p95_latency_s": 175.8,
+   "avg_tokens_in": 1194,
+   "avg_tokens_out": 629,
+   "metrics": {
+    "quotes_reference": 1.0,
+    "reference_flag_correct": 0.833,
+    "has_signoff": 1.0
+   }
+  }
+ },
+ "subset": {
+  "gpt-oss-20b|case_extractor": {
+   "n": 12,
+   "valid_first_pass": 0.9166666666666666,
+   "valid_after_repair": 1.0,
+   "p50_latency_s": 140.0,
+   "p95_latency_s": 199.1,
+   "avg_tokens_in": 2243,
+   "avg_tokens_out": 219,
+   "metrics": {
+    "channel": 1.0,
+    "reference": 1.0,
+    "original_reference": 1.0,
+    "amount": 1.0,
+    "currency": 0.833,
+    "value_date": 1.0,
+    "beneficiary.bic": 1.0,
+    "beneficiary.account_masked": 1.0,
+    "missing_fields": 0.833,
+    "field_accuracy_mean": 0.963
+   }
+  },
+  "gpt-oss-20b|case_classifier": {
+   "n": 12,
+   "valid_first_pass": 1.0,
+   "valid_after_repair": 1.0,
+   "p50_latency_s": 92.8,
+   "p95_latency_s": 180.3,
+   "avg_tokens_in": 1853,
+   "avg_tokens_out": 182,
+   "metrics": {
+    "case_type": 0.917,
+    "priority": 0.917,
+    "routing_team": 1.0,
+    "escalation_team": 0.917,
+    "compliance_flag": 1.0,
+    "case_type_macro_f1": 0.956
+   }
+  },
+  "gpt-oss-20b|rule_validator": {
+   "n": 12,
+   "valid_first_pass": 1.0,
+   "valid_after_repair": 1.0,
+   "p50_latency_s": 251.5,
+   "p95_latency_s": 507.2,
+   "avg_tokens_in": 1328,
+   "avg_tokens_out": 785,
+   "metrics": {
+    "decision": 0.917,
+    "sla_hours": 1.0,
+    "rules_exact": 0.833,
+    "missed_violations": 0.083,
+    "false_violations": 0.083
+   }
+  },
+  "gpt-oss-20b|response_drafter": {
+   "n": 12,
+   "valid_first_pass": 1.0,
+   "valid_after_repair": 1.0,
+   "p50_latency_s": 132.2,
+   "p95_latency_s": 152.7,
+   "avg_tokens_in": 1142,
+   "avg_tokens_out": 262,
+   "metrics": {
+    "quotes_reference": 1.0,
+    "reference_flag_correct": 1.0,
+    "has_signoff": 1.0
+   }
+  },
+  "qwen3-4b|case_extractor": {
+   "n": 12,
+   "valid_first_pass": 0.9166666666666666,
+   "valid_after_repair": 0.9166666666666666,
+   "p50_latency_s": 52.7,
+   "p95_latency_s": 89.8,
+   "avg_tokens_in": 2331,
+   "avg_tokens_out": 207,
+   "metrics": {
+    "channel": 0.917,
+    "reference": 0.917,
+    "original_reference": 1.0,
+    "amount": 0.917,
+    "currency": 0.917,
+    "value_date": 0.833,
+    "beneficiary.bic": 1.0,
+    "beneficiary.account_masked": 1.0,
+    "missing_fields": 0.75,
+    "field_accuracy_mean": 0.917
+   }
+  },
+  "qwen3-4b|case_classifier": {
+   "n": 12,
+   "valid_first_pass": 0.4166666666666667,
+   "valid_after_repair": 1.0,
+   "p50_latency_s": 77.3,
+   "p95_latency_s": 113.6,
+   "avg_tokens_in": 3142,
+   "avg_tokens_out": 235,
+   "metrics": {
+    "case_type": 0.833,
+    "priority": 0.833,
+    "routing_team": 0.75,
+    "escalation_team": 1.0,
+    "compliance_flag": 0.917,
+    "case_type_macro_f1": 0.819
+   }
+  },
+  "qwen3-4b|rule_validator": {
+   "n": 12,
+   "valid_first_pass": 1.0,
+   "valid_after_repair": 1.0,
+   "p50_latency_s": 27.6,
+   "p95_latency_s": 40.9,
+   "avg_tokens_in": 1338,
+   "avg_tokens_out": 73,
+   "metrics": {
+    "decision": 0.25,
+    "sla_hours": 0.917,
+    "rules_exact": 0.167,
+    "missed_violations": 0.083,
+    "false_violations": 0.833
+   }
+  },
+  "qwen3-4b|response_drafter": {
+   "n": 12,
+   "valid_first_pass": 0.0,
+   "valid_after_repair": 1.0,
+   "p50_latency_s": 85.1,
+   "p95_latency_s": 122.8,
+   "avg_tokens_in": 2674,
+   "avg_tokens_out": 379,
+   "metrics": {
+    "quotes_reference": 1.0,
+    "reference_flag_correct": 1.0,
+    "has_signoff": 1.0
+   }
+  },
+  "deepseek-r1-7b|case_extractor": {
+   "n": 12,
+   "valid_first_pass": 0.5,
+   "valid_after_repair": 0.6666666666666666,
+   "p50_latency_s": 244.3,
+   "p95_latency_s": 569.7,
+   "avg_tokens_in": 3354,
+   "avg_tokens_out": 1256,
+   "metrics": {
+    "channel": 0.583,
+    "reference": 0.583,
+    "original_reference": 0.917,
+    "amount": 0.667,
+    "currency": 0.583,
+    "value_date": 0.5,
+    "beneficiary.bic": 0.5,
+    "beneficiary.account_masked": 0.75,
+    "missing_fields": 0.667,
+    "field_accuracy_mean": 0.639
+   }
+  },
+  "deepseek-r1-7b|case_classifier": {
+   "n": 12,
+   "valid_first_pass": 1.0,
+   "valid_after_repair": 1.0,
+   "p50_latency_s": 136.0,
+   "p95_latency_s": 189.1,
+   "avg_tokens_in": 1846,
+   "avg_tokens_out": 525,
+   "metrics": {
+    "case_type": 0.667,
+    "priority": 0.75,
+    "routing_team": 0.917,
+    "escalation_team": 0.75,
+    "compliance_flag": 1.0,
+    "case_type_macro_f1": 0.752
+   }
+  },
+  "deepseek-r1-7b|rule_validator": {
+   "n": 12,
+   "valid_first_pass": 1.0,
+   "valid_after_repair": 1.0,
+   "p50_latency_s": 122.9,
+   "p95_latency_s": 171.9,
+   "avg_tokens_in": 1331,
+   "avg_tokens_out": 554,
+   "metrics": {
+    "decision": 0.333,
+    "sla_hours": 1.0,
+    "rules_exact": 0.25,
+    "missed_violations": 0.0,
+    "false_violations": 1.833
+   }
+  },
+  "deepseek-r1-7b|response_drafter": {
+   "n": 12,
+   "valid_first_pass": 1.0,
+   "valid_after_repair": 1.0,
+   "p50_latency_s": 122.1,
+   "p95_latency_s": 160.8,
+   "avg_tokens_in": 1143,
+   "avg_tokens_out": 591,
+   "metrics": {
+    "quotes_reference": 1.0,
+    "reference_flag_correct": 0.833,
+    "has_signoff": 1.0
+   }
+  }
+ },
+ "full_qwen": {
+  "case_extractor": {
+   "n": 24,
+   "valid_first_pass": 0.9583333333333334,
+   "valid_after_repair": 0.9583333333333334,
+   "p50_latency_s": 51.4,
+   "p95_latency_s": 81.6,
+   "avg_tokens_in": 2229,
+   "avg_tokens_out": 198,
+   "metrics": {
+    "channel": 0.958,
+    "reference": 0.958,
+    "original_reference": 1.0,
+    "amount": 0.917,
+    "currency": 0.917,
+    "value_date": 0.792,
+    "beneficiary.bic": 1.0,
+    "beneficiary.account_masked": 0.917,
+    "missing_fields": 0.75,
+    "field_accuracy_mean": 0.912
+   }
+  },
+  "case_classifier": {
+   "n": 24,
+   "valid_first_pass": 0.5833333333333334,
+   "valid_after_repair": 1.0,
+   "p50_latency_s": 45.5,
+   "p95_latency_s": 137.4,
+   "avg_tokens_in": 2772,
+   "avg_tokens_out": 209,
+   "metrics": {
+    "case_type": 0.833,
+    "priority": 0.625,
+    "routing_team": 0.708,
+    "escalation_team": 0.792,
+    "compliance_flag": 0.875,
+    "case_type_macro_f1": 0.798
+   }
+  },
+  "rule_validator": {
+   "n": 24,
+   "valid_first_pass": 1.0,
+   "valid_after_repair": 1.0,
+   "p50_latency_s": 27.5,
+   "p95_latency_s": 29.1,
+   "avg_tokens_in": 1334,
+   "avg_tokens_out": 71,
+   "metrics": {
+    "decision": 0.292,
+    "sla_hours": 0.875,
+    "rules_exact": 0.208,
+    "missed_violations": 0.083,
+    "false_violations": 0.792
+   }
+  },
+  "response_drafter": {
+   "n": 24,
+   "valid_first_pass": 0.0,
+   "valid_after_repair": 0.9583333333333334,
+   "p50_latency_s": 81.4,
+   "p95_latency_s": 102.4,
+   "avg_tokens_in": 2567,
+   "avg_tokens_out": 368,
+   "metrics": {
+    "quotes_reference": 0.958,
+    "reference_flag_correct": 0.958,
+    "has_signoff": 0.958
+   }
+  }
+ },
+ "versions": {
+  "1.0.0": {
+   "full": {
+    "n": 24,
+    "valid_first_pass": 1.0,
+    "valid_after_repair": 1.0,
+    "p50_latency_s": 40.6,
+    "p95_latency_s": 51.8,
+    "avg_tokens_in": 1057,
+    "avg_tokens_out": 115,
+    "metrics": {
+     "case_type": 0.833,
+     "priority": 0.75,
+     "routing_team": 0.833,
+     "escalation_team": 0.875,
+     "compliance_flag": 0.958,
+     "case_type_macro_f1": 0.783
+    }
+   },
+   "edge": {
+    "n": 8,
+    "valid_first_pass": 1.0,
+    "valid_after_repair": 1.0,
+    "p50_latency_s": 41.3,
+    "p95_latency_s": 50.0,
+    "avg_tokens_in": 1067,
+    "avg_tokens_out": 123,
+    "metrics": {
+     "case_type": 0.625,
+     "priority": 0.625,
+     "routing_team": 0.75,
+     "escalation_team": 0.875,
+     "compliance_flag": 0.875,
+     "case_type_macro_f1": 0.481
+    }
+   }
+  },
+  "1.1.0": {
+   "full": {
+    "n": 24,
+    "valid_first_pass": 0.5833333333333334,
+    "valid_after_repair": 1.0,
+    "p50_latency_s": 45.5,
+    "p95_latency_s": 137.4,
+    "avg_tokens_in": 2772,
+    "avg_tokens_out": 209,
+    "metrics": {
+     "case_type": 0.833,
+     "priority": 0.625,
+     "routing_team": 0.708,
+     "escalation_team": 0.792,
+     "compliance_flag": 0.875,
+     "case_type_macro_f1": 0.798
+    }
+   },
+   "edge": {
+    "n": 8,
+    "valid_first_pass": 0.375,
+    "valid_after_repair": 1.0,
+    "p50_latency_s": 74.1,
+    "p95_latency_s": 146.5,
+    "avg_tokens_in": 3262,
+    "avg_tokens_out": 298,
+    "metrics": {
+     "case_type": 0.625,
+     "priority": 0.625,
+     "routing_team": 0.75,
+     "escalation_team": 0.75,
+     "compliance_flag": 0.875,
+     "case_type_macro_f1": 0.56
+    }
+   }
+  }
+ },
+ "per_case": {
+  "PI-001": {
+   "gpt-oss-20b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "gpt-oss-20b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "qwen3-4b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 1,
+    "valid": true
+   },
+   "qwen3-4b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_extractor": {
+    "channel": 0,
+    "reference": 0,
+    "original_reference": 1,
+    "amount": 0,
+    "currency": 0,
+    "value_date": 0,
+    "beneficiary.bic": 0,
+    "beneficiary.account_masked": 0,
+    "missing_fields": 1,
+    "valid": false
+   },
+   "deepseek-r1-7b|case_classifier": {
+    "case_type": 0,
+    "priority": 0,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   }
+  },
+  "PI-002": {
+   "gpt-oss-20b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "gpt-oss-20b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_classifier": {
+    "case_type": 1,
+    "priority": 0,
+    "routing_team": 1,
+    "escalation_team": 0,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "qwen3-4b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 1,
+    "valid": true
+   },
+   "qwen3-4b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_extractor": {
+    "channel": 0,
+    "reference": 0,
+    "original_reference": 1,
+    "amount": 0,
+    "currency": 0,
+    "value_date": 0,
+    "beneficiary.bic": 0,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": false
+   },
+   "deepseek-r1-7b|case_classifier": {
+    "case_type": 1,
+    "priority": 0,
+    "routing_team": 1,
+    "escalation_team": 0,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 3,
+    "valid": true
+   },
+   "deepseek-r1-7b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   }
+  },
+  "PI-003": {
+   "gpt-oss-20b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|case_classifier": {
+    "case_type": 0,
+    "priority": 0,
+    "routing_team": 1,
+    "escalation_team": 0,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "gpt-oss-20b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "qwen3-4b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 0,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 1,
+    "valid": true
+   },
+   "qwen3-4b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_extractor": {
+    "channel": 0,
+    "reference": 0,
+    "original_reference": 1,
+    "amount": 0,
+    "currency": 0,
+    "value_date": 0,
+    "beneficiary.bic": 0,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": false
+   },
+   "deepseek-r1-7b|case_classifier": {
+    "case_type": 0,
+    "priority": 0,
+    "routing_team": 1,
+    "escalation_team": 0,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 4,
+    "valid": true
+   },
+   "deepseek-r1-7b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   }
+  },
+  "PI-004": {
+   "gpt-oss-20b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|case_classifier": {
+    "case_type": 0,
+    "priority": 0,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "gpt-oss-20b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 0,
+    "currency": 0,
+    "value_date": 0,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 0,
+    "valid": true
+   },
+   "qwen3-4b|case_classifier": {
+    "case_type": 1,
+    "priority": 0,
+    "routing_team": 1,
+    "escalation_team": 0,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "qwen3-4b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "qwen3-4b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 0,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 0,
+    "has_signoff": 1,
+    "valid": true
+   }
+  },
+  "PI-005": {
+   "gpt-oss-20b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 0,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 0,
+    "valid": true
+   },
+   "qwen3-4b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "qwen3-4b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 1,
+    "valid": true
+   },
+   "qwen3-4b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 0,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 0,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 2,
+    "valid": true
+   },
+   "deepseek-r1-7b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   }
+  },
+  "PI-006": {
+   "gpt-oss-20b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 0,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "gpt-oss-20b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 0,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "qwen3-4b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 0,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 1,
+    "valid": true
+   },
+   "qwen3-4b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 0,
+    "beneficiary.account_masked": 0,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 0,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 2,
+    "valid": true
+   },
+   "deepseek-r1-7b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   }
+  },
+  "PI-007": {
+   "gpt-oss-20b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "gpt-oss-20b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "qwen3-4b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 1,
+    "valid": true
+   },
+   "qwen3-4b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_extractor": {
+    "channel": 0,
+    "reference": 0,
+    "original_reference": 0,
+    "amount": 0,
+    "currency": 0,
+    "value_date": 0,
+    "beneficiary.bic": 0,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": false
+   },
+   "deepseek-r1-7b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   }
+  },
+  "PI-008": {
+   "gpt-oss-20b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 0,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 0,
+    "valid": true
+   },
+   "gpt-oss-20b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "gpt-oss-20b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 0,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 0,
+    "valid": true
+   },
+   "qwen3-4b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "qwen3-4b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 1,
+    "false_violations": 1,
+    "valid": true
+   },
+   "qwen3-4b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_extractor": {
+    "channel": 0,
+    "reference": 0,
+    "original_reference": 1,
+    "amount": 0,
+    "currency": 0,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 0,
+    "valid": false
+   },
+   "deepseek-r1-7b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 2,
+    "valid": true
+   },
+   "deepseek-r1-7b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   }
+  },
+  "PI-009": {
+   "gpt-oss-20b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "gpt-oss-20b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "qwen3-4b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 1,
+    "valid": true
+   },
+   "qwen3-4b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_extractor": {
+    "channel": 0,
+    "reference": 0,
+    "original_reference": 1,
+    "amount": 0,
+    "currency": 0,
+    "value_date": 0,
+    "beneficiary.bic": 0,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": false
+   },
+   "deepseek-r1-7b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 0,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   }
+  },
+  "PI-010": {
+   "gpt-oss-20b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "gpt-oss-20b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 0,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 0,
+    "missing_fields": 0,
+    "valid": true
+   },
+   "qwen3-4b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "qwen3-4b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "qwen3-4b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 0,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 0,
+    "missing_fields": 0,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "deepseek-r1-7b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   }
+  },
+  "PI-011": {
+   "gpt-oss-20b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "gpt-oss-20b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 0,
+    "escalation_team": 1,
+    "compliance_flag": 0,
+    "valid": true
+   },
+   "qwen3-4b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 1,
+    "valid": true
+   },
+   "qwen3-4b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 0,
+    "beneficiary.account_masked": 0,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_classifier": {
+    "case_type": 1,
+    "priority": 0,
+    "routing_team": 1,
+    "escalation_team": 0,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 4,
+    "valid": true
+   },
+   "deepseek-r1-7b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   }
+  },
+  "PI-012": {
+   "gpt-oss-20b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "gpt-oss-20b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 0,
+    "escalation_team": 1,
+    "compliance_flag": 0,
+    "valid": true
+   },
+   "qwen3-4b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 0,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 1,
+    "valid": true
+   },
+   "qwen3-4b|response_drafter": {
+    "quotes_reference": 0,
+    "reference_flag_correct": 0,
+    "has_signoff": 0,
+    "valid": false
+   },
+   "deepseek-r1-7b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   }
+  },
+  "PI-013": {
+   "gpt-oss-20b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "gpt-oss-20b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_classifier": {
+    "case_type": 1,
+    "priority": 0,
+    "routing_team": 0,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "qwen3-4b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 1,
+    "valid": true
+   },
+   "qwen3-4b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 0,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 0,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 3,
+    "valid": true
+   },
+   "deepseek-r1-7b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   }
+  },
+  "PI-014": {
+   "gpt-oss-20b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "gpt-oss-20b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_classifier": {
+    "case_type": 1,
+    "priority": 0,
+    "routing_team": 0,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "qwen3-4b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 1,
+    "valid": true
+   },
+   "qwen3-4b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 0,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   }
+  },
+  "PI-015": {
+   "gpt-oss-20b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "gpt-oss-20b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "qwen3-4b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "qwen3-4b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 0,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "deepseek-r1-7b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   }
+  },
+  "PI-016": {
+   "gpt-oss-20b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|case_classifier": {
+    "case_type": 1,
+    "priority": 0,
+    "routing_team": 1,
+    "escalation_team": 0,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "gpt-oss-20b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_classifier": {
+    "case_type": 1,
+    "priority": 0,
+    "routing_team": 0,
+    "escalation_team": 0,
+    "compliance_flag": 0,
+    "valid": true
+   },
+   "qwen3-4b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 1,
+    "valid": true
+   },
+   "qwen3-4b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_extractor": {
+    "channel": 0,
+    "reference": 0,
+    "original_reference": 1,
+    "amount": 0,
+    "currency": 0,
+    "value_date": 0,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": false
+   },
+   "deepseek-r1-7b|case_classifier": {
+    "case_type": 1,
+    "priority": 0,
+    "routing_team": 1,
+    "escalation_team": 0,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 0,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 2,
+    "valid": true
+   },
+   "deepseek-r1-7b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   }
+  },
+  "PI-017": {
+   "gpt-oss-20b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "gpt-oss-20b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_classifier": {
+    "case_type": 0,
+    "priority": 0,
+    "routing_team": 0,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "qwen3-4b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "qwen3-4b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_classifier": {
+    "case_type": 0,
+    "priority": 0,
+    "routing_team": 0,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 0,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": false
+   },
+   "deepseek-r1-7b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 0,
+    "has_signoff": 1,
+    "valid": true
+   }
+  },
+  "PI-018": {
+   "gpt-oss-20b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "gpt-oss-20b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "qwen3-4b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 1,
+    "valid": true
+   },
+   "qwen3-4b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "deepseek-r1-7b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 0,
+    "has_signoff": 1,
+    "valid": true
+   }
+  },
+  "PI-019": {
+   "gpt-oss-20b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "gpt-oss-20b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "qwen3-4b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 1,
+    "valid": true
+   },
+   "qwen3-4b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 0,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_classifier": {
+    "case_type": 0,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 2,
+    "valid": true
+   },
+   "deepseek-r1-7b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   }
+  },
+  "PI-020": {
+   "gpt-oss-20b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 0,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 0,
+    "valid": true
+   },
+   "gpt-oss-20b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 1,
+    "false_violations": 0,
+    "valid": true
+   },
+   "gpt-oss-20b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 0,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 0,
+    "valid": true
+   },
+   "qwen3-4b|case_classifier": {
+    "case_type": 0,
+    "priority": 0,
+    "routing_team": 0,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "qwen3-4b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "qwen3-4b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 0,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "deepseek-r1-7b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 0,
+    "has_signoff": 1,
+    "valid": true
+   }
+  },
+  "PI-021": {
+   "gpt-oss-20b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|case_classifier": {
+    "case_type": 0,
+    "priority": 0,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "gpt-oss-20b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_classifier": {
+    "case_type": 0,
+    "priority": 0,
+    "routing_team": 1,
+    "escalation_team": 0,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "qwen3-4b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 1,
+    "valid": true
+   },
+   "qwen3-4b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_extractor": {
+    "channel": 0,
+    "reference": 0,
+    "original_reference": 1,
+    "amount": 0,
+    "currency": 0,
+    "value_date": 0,
+    "beneficiary.bic": 0,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": false
+   },
+   "deepseek-r1-7b|case_classifier": {
+    "case_type": 0,
+    "priority": 0,
+    "routing_team": 1,
+    "escalation_team": 0,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 2,
+    "valid": true
+   },
+   "deepseek-r1-7b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   }
+  },
+  "PI-022": {
+   "gpt-oss-20b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 0,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 0,
+    "valid": true
+   },
+   "gpt-oss-20b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "gpt-oss-20b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_extractor": {
+    "channel": 0,
+    "reference": 0,
+    "original_reference": 1,
+    "amount": 0,
+    "currency": 1,
+    "value_date": 0,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 0,
+    "valid": false
+   },
+   "qwen3-4b|case_classifier": {
+    "case_type": 0,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "qwen3-4b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 1,
+    "false_violations": 1,
+    "valid": true
+   },
+   "qwen3-4b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_extractor": {
+    "channel": 0,
+    "reference": 0,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 0,
+    "value_date": 0,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 0,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_classifier": {
+    "case_type": 0,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 4,
+    "valid": true
+   },
+   "deepseek-r1-7b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   }
+  },
+  "PI-023": {
+   "gpt-oss-20b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|rule_validator": {
+    "decision": 1,
+    "sla_hours": 1,
+    "rules_exact": 1,
+    "missed_violations": 0,
+    "false_violations": 0,
+    "valid": true
+   },
+   "gpt-oss-20b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_classifier": {
+    "case_type": 1,
+    "priority": 1,
+    "routing_team": 1,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "qwen3-4b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 1,
+    "valid": true
+   },
+   "qwen3-4b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 0,
+    "beneficiary.account_masked": 0,
+    "missing_fields": 0,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_classifier": {
+    "case_type": 0,
+    "priority": 0,
+    "routing_team": 0,
+    "escalation_team": 1,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 4,
+    "valid": true
+   },
+   "deepseek-r1-7b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   }
+  },
+  "PI-024": {
+   "gpt-oss-20b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|case_classifier": {
+    "case_type": 1,
+    "priority": 0,
+    "routing_team": 1,
+    "escalation_team": 0,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 1,
+    "valid": true
+   },
+   "gpt-oss-20b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 1,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 1,
+    "valid": true
+   },
+   "qwen3-4b|case_classifier": {
+    "case_type": 1,
+    "priority": 0,
+    "routing_team": 1,
+    "escalation_team": 0,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "qwen3-4b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 1,
+    "valid": true
+   },
+   "qwen3-4b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_extractor": {
+    "channel": 1,
+    "reference": 1,
+    "original_reference": 1,
+    "amount": 1,
+    "currency": 1,
+    "value_date": 1,
+    "beneficiary.bic": 0,
+    "beneficiary.account_masked": 1,
+    "missing_fields": 0,
+    "valid": true
+   },
+   "deepseek-r1-7b|case_classifier": {
+    "case_type": 1,
+    "priority": 0,
+    "routing_team": 1,
+    "escalation_team": 0,
+    "compliance_flag": 1,
+    "valid": true
+   },
+   "deepseek-r1-7b|rule_validator": {
+    "decision": 0,
+    "sla_hours": 1,
+    "rules_exact": 0,
+    "missed_violations": 0,
+    "false_violations": 3,
+    "valid": true
+   },
+   "deepseek-r1-7b|response_drafter": {
+    "quotes_reference": 1,
+    "reference_flag_correct": 1,
+    "has_signoff": 1,
+    "valid": true
+   }
+  }
+ }
+}

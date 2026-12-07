@@ -1,0 +1,20 @@
+digraph G {
+  rankdir=TB; graph [fontname="Helvetica", fontsize=10, nodesep=0.35, ranksep=0.35, pad=0.1];
+  node [shape=box, style="rounded,filled", fillcolor="#EEF2F7", color="#4A5A70", fontname="Helvetica", fontsize=9.5, width=2.4];
+  edge [color="#4A5A70", fontname="Helvetica", fontsize=8];
+  req [label="Client / branch request\n(email, portal; EN or EN-AR)", fillcolor="#FFFFFF"];
+  ex  [label="1 case_extractor 1.0.0\n→ ExtractorOutput: channel, UETR/SARIE\nref, amount, parties (masked), missing"];
+  cl  [label="2 case_classifier 1.1.0\n→ ClassifierOutput: case type, P1–P4,\nteam, escalation, compliance flag"];
+  va  [label="3 rule_validator 1.0.0\n→ ValidatorOutput: R1–R8 violations,\ndecision, documents, SLA hours"];
+  dr  [label="4 response_drafter 1.0.0\n→ DrafterOutput: client reply (no\ntipping-off, no unmasked accounts)"];
+  cli [label="Client reply\n(investigator approves)", fillcolor="#FFFFFF"];
+  cms [label="Case system + investigator queue\n(hold / reject decisions)", fillcolor="#FFFFFF"];
+  pyd [label="Pydantic validation after every step\n(fail → 1 repair re-prompt, logged separately)", shape=note, fillcolor="#FFF6E0", color="#B08A3E"];
+  {rank=same; req; ex; cl;}
+  {rank=same; va; dr; cli;}
+  req -> ex -> cl;
+  cl -> va;
+  va -> dr -> cli;
+  va -> cms;
+  {rank=same; cms; pyd;}
+}
